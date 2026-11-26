@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tampertrace"
+version = "0.1.0"
+description = "Explainable detection of tampering in logs and file metadata (rules + anomaly detection)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["numpy>=1.23", "scikit-learn>=1.2", "joblib>=1.2"]
+
+[project.scripts]
+tampertrace = "tampertrace.cli:main"
+
+[tool.setuptools]
+packages = ["tampertrace"]
